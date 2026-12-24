@@ -1,0 +1,428 @@
+{
+  "passed": true,
+  "files_compared": 451,
+  "matrices_compared": 151,
+  "svgs_compared": 76,
+  "excluded_svg_content": "wall-clock runtime footer",
+  "numeric_values_compared": 9870517,
+  "tolerance": 0,
+  "excluded_xml_fields": [
+    "created",
+    "last_modified",
+    "current_runtime"
+  ],
+  "differences": [],
+  "coverage": {
+    "requested_minutes": 4320.0,
+    "full_save_interval_minutes": 60.0,
+    "scheduled_snapshots": 73,
+    "complete": true
+  },
+  "processes": {
+    "cpp": {
+      "exit_code": 0,
+      "wall_seconds": 169.4329648300045
+    },
+    "python": {
+      "exit_code": 0,
+      "wall_seconds": 193.88983803900192
+    }
+  },
+  "python_version": "3.13.13",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "physicell_settings": "0.7.0",
+  "physicellpy_source_commit": "f1fec3bea5075b90f376b9586af32a965eed0dbf",
+  "binding_patch_sha256": "8aa93511a45c5720eb703ea4d484f4cbb40b2e80f3cf208141bfc3bb960c7c16",
+  "input_config_sha256": {
+    "cpp": "e3f4adc9db4ddbdd929ced189d460fd8c3276ec82233c2cb8aa8c9afb9c46fe1",
+    "python": "c69ec95431ebfd723ae61dbc8fc16d016915a45a3c87c6bdf2eb9a333219bf19"
+  },
+  "native_executable_sha256": "52094fbb52bbef461b32c1dc4b37ecc4497bbdc7739870afb9c8c6f8fc6972a9",
+  "cpp": {
+    "initial_time_minutes": 0.0,
+    "final_time_minutes": 4320.01,
+    "initial_cells": 889,
+    "final_cells": 959
+  },
+  "python": {
+    "initial_time_minutes": 0.0,
+    "final_time_minutes": 4320.01,
+    "initial_cells": 889,
+    "final_cells": 959
+  },
+  "video": {
+    "path": "media/comparison.mp4",
+    "frames": 89,
+    "simulation_snapshots": 73,
+    "fps": 8,
+    "audio": false,
+    "common_axis_extent_microns": 400,
+    "population": [
+      {
+        "minutes": 0.0,
+        "cells": 889,
+        "dead": 0
+      },
+      {
+        "minutes": 60.0,
+        "cells": 898,
+        "dead": 6
+      },
+      {
+        "minutes": 120.0,
+        "cells": 901,
+        "dead": 13
+      },
+      {
+        "minutes": 180.0,
+        "cells": 907,
+        "dead": 15
+      },
+      {
+        "minutes": 240.0,
+        "cells": 909,
+        "dead": 17
+      },
+      {
+        "minutes": 300.0,
+        "cells": 909,
+        "dead": 19
+      },
+      {
+        "minutes": 360.0,
+        "cells": 915,
+        "dead": 22
+      },
+      {
+        "minutes": 420.0,
+        "cells": 918,
+        "dead": 24
+      },
+      {
+        "minutes": 480.0,
+        "cells": 919,
+        "dead": 28
+      },
+      {
+        "minutes": 540.0,
+        "cells": 920,
+        "dead": 30
+      },
+      {
+        "minutes": 600.0,
+        "cells": 917,
+        "dead": 30
+      },
+      {
+        "minutes": 660.0,
+        "cells": 915,
+        "dead": 28
+      },
+      {
+        "minutes": 720.0,
+        "cells": 915,
+        "dead": 29
+      },
+      {
+        "minutes": 780.0,
+        "cells": 922,
+        "dead": 33
+      },
+      {
+        "minutes": 840.0,
+        "cells": 921,
+        "dead": 32
+      },
+      {
+        "minutes": 900.0,
+        "cells": 922,
+        "dead": 31
+      },
+      {
+        "minutes": 960.0,
+        "cells": 922,
+        "dead": 32
+      },
+      {
+        "minutes": 1020.0,
+        "cells": 923,
+        "dead": 31
+      },
+      {
+        "minutes": 1080.0,
+        "cells": 921,
+        "dead": 27
+      },
+      {
+        "minutes": 1140.0,
+        "cells": 921,
+        "dead": 26
+      },
+      {
+        "minutes": 1200.0,
+        "cells": 919,
+        "dead": 26
+      },
+      {
+        "minutes": 1260.0,
+        "cells": 917,
+        "dead": 25
+      },
+      {
+        "minutes": 1320.0,
+        "cells": 919,
+        "dead": 27
+      },
+      {
+        "minutes": 1380.0,
+        "cells": 916,
+        "dead": 27
+      },
+      {
+        "minutes": 1440.0,
+        "cells": 916,
+        "dead": 26
+      },
+      {
+        "minutes": 1500.0,
+        "cells": 919,
+        "dead": 28
+      },
+      {
+        "minutes": 1560.0,
+        "cells": 917,
+        "dead": 23
+      },
+      {
+        "minutes": 1620.0,
+        "cells": 919,
+        "dead": 24
+      },
+      {
+        "minutes": 1680.0,
+        "cells": 924,
+        "dead": 25
+      },
+      {
+        "minutes": 1740.0,
+        "cells": 922,
+        "dead": 26
+      },
+      {
+        "minutes": 1800.0,
+        "cells": 923,
+        "dead": 22
+      },
+      {
+        "minutes": 1860.0,
+        "cells": 922,
+        "dead": 20
+      },
+      {
+        "minutes": 1920.0,
+        "cells": 923,
+        "dead": 21
+      },
+      {
+        "minutes": 1980.0,
+        "cells": 921,
+        "dead": 19
+      },
+      {
+        "minutes": 2040.0,
+        "cells": 926,
+        "dead": 23
+      },
+      {
+        "minutes": 2100.0,
+        "cells": 931,
+        "dead": 22
+      },
+      {
+        "minutes": 2160.0,
+        "cells": 934,
+        "dead": 25
+      },
+      {
+        "minutes": 2220.0,
+        "cells": 933,
+        "dead": 22
+      },
+      {
+        "minutes": 2280.0,
+        "cells": 934,
+        "dead": 24
+      },
+      {
+        "minutes": 2340.0,
+        "cells": 940,
+        "dead": 25
+      },
+      {
+        "minutes": 2400.0,
+        "cells": 940,
+        "dead": 25
+      },
+      {
+        "minutes": 2460.0,
+        "cells": 940,
+        "dead": 23
+      },
+      {
+        "minutes": 2520.0,
+        "cells": 940,
+        "dead": 23
+      },
+      {
+        "minutes": 2580.0,
+        "cells": 941,
+        "dead": 25
+      },
+      {
+        "minutes": 2640.0,
+        "cells": 940,
+        "dead": 23
+      },
+      {
+        "minutes": 2700.0,
+        "cells": 944,
+        "dead": 25
+      },
+      {
+        "minutes": 2760.0,
+        "cells": 945,
+        "dead": 28
+      },
+      {
+        "minutes": 2820.0,
+        "cells": 945,
+        "dead": 32
+      },
+      {
+        "minutes": 2880.0,
+        "cells": 946,
+        "dead": 32
+      },
+      {
+        "minutes": 2940.0,
+        "cells": 944,
+        "dead": 34
+      },
+      {
+        "minutes": 3000.0,
+        "cells": 941,
+        "dead": 32
+      },
+      {
+        "minutes": 3060.0,
+        "cells": 942,
+        "dead": 32
+      },
+      {
+        "minutes": 3120.0,
+        "cells": 944,
+        "dead": 31
+      },
+      {
+        "minutes": 3180.0,
+        "cells": 946,
+        "dead": 31
+      },
+      {
+        "minutes": 3240.0,
+        "cells": 948,
+        "dead": 29
+      },
+      {
+        "minutes": 3300.0,
+        "cells": 946,
+        "dead": 25
+      },
+      {
+        "minutes": 3360.0,
+        "cells": 947,
+        "dead": 23
+      },
+      {
+        "minutes": 3420.0,
+        "cells": 948,
+        "dead": 21
+      },
+      {
+        "minutes": 3480.0,
+        "cells": 948,
+        "dead": 17
+      },
+      {
+        "minutes": 3540.0,
+        "cells": 947,
+        "dead": 21
+      },
+      {
+        "minutes": 3600.0,
+        "cells": 946,
+        "dead": 23
+      },
+      {
+        "minutes": 3660.0,
+        "cells": 948,
+        "dead": 25
+      },
+      {
+        "minutes": 3720.0,
+        "cells": 953,
+        "dead": 24
+      },
+      {
+        "minutes": 3780.0,
+        "cells": 954,
+        "dead": 29
+      },
+      {
+        "minutes": 3840.0,
+        "cells": 954,
+        "dead": 28
+      },
+      {
+        "minutes": 3900.0,
+        "cells": 954,
+        "dead": 29
+      },
+      {
+        "minutes": 3960.0,
+        "cells": 959,
+        "dead": 33
+      },
+      {
+        "minutes": 4020.0,
+        "cells": 955,
+        "dead": 29
+      },
+      {
+        "minutes": 4080.0,
+        "cells": 956,
+        "dead": 30
+      },
+      {
+        "minutes": 4140.0,
+        "cells": 954,
+        "dead": 28
+      },
+      {
+        "minutes": 4200.0,
+        "cells": 956,
+        "dead": 30
+      },
+      {
+        "minutes": 4260.0,
+        "cells": 954,
+        "dead": 31
+      },
+      {
+        "minutes": 4320.0,
+        "cells": 959,
+        "dead": 33
+      }
+    ]
+  }
+}
