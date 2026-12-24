@@ -1,0 +1,15 @@
+diff --git a/physicell_bindings.cpp b/physicell_bindings.cpp
+index e4cbe6b..5a1efd5 100644
+--- a/physicell_bindings.cpp
++++ b/physicell_bindings.cpp
+@@ -466,6 +466,10 @@ PYBIND11_MODULE(physicellpy, m)
+ 
+     add_microenvironment_bindings(m);
+ 
++    m.def("normal_random", &PhysiCell::NormalRandom,
++          py::arg("mean"), py::arg("standard_deviation"),
++          "Draw from PhysiCell's native random stream, preserving sample reproducibility.");
++
+     // ---------------------------------------------------------------
+     // Custom_Cell_Data
+     // Backed internally by parallel vectors of names/units/values so

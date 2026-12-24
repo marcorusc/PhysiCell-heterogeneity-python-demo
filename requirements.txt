@@ -1,0 +1,9 @@
+# Tested with Python 3.13 on Linux. Build tools are local to the virtual environment.
+physicell-settings==0.7.0
+numpy==2.5.5
+matplotlib==3.11.2
+pillow==13.0.0
+imageio-ffmpeg==0.8.2
+pybind11==3.1.0
+cmake==4.5.1
+ninja==1.13.2
